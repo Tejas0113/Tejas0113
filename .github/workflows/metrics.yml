@@ -138,13 +138,23 @@ jobs:
           user: Tejas0113
           base: ""
           config_timezone: Asia/Kolkata
+          config_padding: 0, 8 + 14%
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
           extras_css: |
             svg { color: #8b949e; }
-            .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
+            .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 14px 16px; margin: 2px; box-sizing: border-box; overflow: hidden; }
             h1, h2, h3 { color: #58a6ff !important; }
             .field svg { fill: #8b949e; }
+          extras_js: |
+            for (const {a, b} of [
+              {a:"#216e39", b:"#58a6ff"},
+              {a:"#30a14e", b:"#388bfd"},
+              {a:"#40c463", b:"#1f6feb"},
+              {a:"#9be9a8", b:"#0c2d6b"},
+              {a:"#ebedf0", b:"#161b22"},
+            ])
+              document.querySelectorAll(`svg g [fill="${a}"]`).forEach(node => node.setAttribute("fill", b))
 
       - name: Detailed Languages Breakdown
         uses: lowlighter/metrics@latest
@@ -159,6 +169,7 @@ jobs:
           plugin_languages_details: bytes-size, percentage
           plugin_languages_indepth: yes
           plugin_languages_sections: most-used, recently-used
+          plugin_languages_recent_days: 30
           plugin_languages_limit: 8
           plugin_languages_other: no
           extras_css: |
@@ -178,6 +189,7 @@ jobs:
           config_timezone: Asia/Kolkata
           plugin_habits: yes
           plugin_habits_from: 200
+          plugin_habits_days: 30
           plugin_habits_facts: yes
           plugin_habits_charts: yes
           extras_css: |
@@ -199,7 +211,7 @@ jobs:
           plugin_achievements_threshold: C
           plugin_achievements_display: compact
           plugin_topics: yes
-          plugin_topics_mode: mastered
+          plugin_topics_mode: starred
           plugin_topics_sort: stars
           plugin_topics_limit: 12
           config_order: achievements, topics

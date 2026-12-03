@@ -1,15 +1,11 @@
 <div align="center">
 
-# Tejas Namde
+<img src="/assets/hero.svg" alt="Tejas Namde — Cybersecurity, Full-Stack &amp; Web Engineering" width="100%" />
 
-**Cybersecurity Student · Full-Stack & Web Developer · Python & AI Builder**
-
-<sub>Mumbai, India · B.Tech CSE (2026–2030) · Building. Breaking. Securing. Learning.</sub>
-
-<br /><br />
+<br />
 
 <a href="https://www.linkedin.com/in/tejas-namde-976036268/">
-  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzU4YTZmZiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0y.Nzl2OC4zN2gyLjc5di00LjkzYzAtLjc3LjYyLTEuNCAxLjM5LTEuNGExLjQgMS40IDAgMCAxIDEuNCAxLjR2NC45M2gyLjc1TTYuODggOC41NmExLjY4IDEuNjggMCAwIDAgMS42OC0xLjY4YzAtLjkzLS43NS0xLjY5LTEuNjgtMS42OWExLjY5IDEuNjkgMCAwIDAtMS42OSAxLjY5YzAgLjkzLjc2IDEuNjggMS42OSAxLjY4bTEuMzkgOS45NHYtOC4zN0g1LjV2OC4zN2gyLjc3eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" />
 </a>
 <a href="https://www.instagram.com/tejas_0781">
   <img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=f472b6" alt="Instagram" />
@@ -18,7 +14,7 @@
   <img src="https://img.shields.io/badge/Spotify-0d1117?style=for-the-badge&logo=spotify&logoColor=1db954" alt="Spotify" />
 </a>
 <a href="https://github.com/Tejas0113?tab=repositories">
-  <img src="https://img.shields.io/badge/Projects-Tejas0113-0d1117?style=for-the-badge&logo=github&logoColor=c9d1d9" alt="GitHub Repositories" />
+  <img src="https://img.shields.io/badge/Repositories-29-0d1117?style=for-the-badge&logo=github&logoColor=c9d1d9" alt="GitHub Repositories" />
 </a>
 
 </div>
@@ -27,11 +23,22 @@
 
 ### Focus & Engineering
 
-- **Cybersecurity & AI Defense:** Building [**S.P.E.A.R.**](https://github.com/Tejas0113/S.P.E.A.R.) (*Systemic Prevention, Elite Awareness & Resilience*), a full-stack AI cybercrime defense and scam intelligence platform, alongside security-oriented web architectures.
-- **Full-Stack Web Engineering:** Designing and shipping production web apps and interactive interfaces with **TypeScript, React, Next.js, Vite, Tailwind CSS, Express, Prisma, and Supabase** — including **TypeSpeed 1.0**, **Gully-Score 1.0**, **Shortly**, **Focus**, **FileForage**, **Liquid Flow Cursor**, and **Civica**.
-- **Python, ML & Tooling:** Developing data classification models (`scikit-learn`, `pandas`, `numpy`), computer-vision prototypes, and developer utilities (`30_days_Python_Challenge`, `DecodeLabs-Project-2`).
+- **Cybersecurity & AI Defense:** Building [**S.P.E.A.R.**](https://github.com/Tejas0113/S.P.E.A.R.) (*Systemic Prevention, Elite Awareness & Resilience*) — an AI-powered cybercrime defense and scam intelligence platform — alongside security-focused web tooling.
+- **Full-Stack & Web Engineering:** Shipping responsive, interactive web applications with **TypeScript, React, Next.js, Vite, Tailwind CSS, Express, Prisma, and Supabase** — including **TypeSpeed 1.0**, **Gully-Score 1.0**, **Shortly**, **Focus**, **FileForage**, **Liquid Flow Cursor**, and **Civica**.
+- **Python, ML & Automation:** Building supervised classification pipelines (`scikit-learn`, `pandas`, `numpy`), computer-vision prototypes, and CLI automation (`30_days_Python_Challenge`, `DecodeLabs-Project-2`).
 
-**Core Stack:** `TypeScript` · `Python` · `React` · `Next.js` · `Tailwind CSS` · `Express` · `Prisma` · `Supabase` · `Gemini API` · `Vercel`
+<div align="center">
+  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178c6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776ab" alt="Python" />
+  <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61dafb" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=ffffff" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=38bdf8" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Express-0d1117?style=flat-square&logo=express&logoColor=ffffff" alt="Express" />
+  <img src="https://img.shields.io/badge/Prisma-0d1117?style=flat-square&logo=prisma&logoColor=5a67d8" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=3ecf8e" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Gemini_API-0d1117?style=flat-square&logo=googlegemini&logoColor=8e75b2" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=ffffff" alt="Vercel" />
+</div>
 
 ---
 
@@ -98,7 +105,7 @@
       <img src="/metrics.habits.svg" alt="Coding habits, active hours, and weekly commit distribution" width="100%" />
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="/metrics.achievements.svg" alt="GitHub achievements and mastered repository topics" width="100%" />
+      <img src="/metrics.achievements.svg" alt="GitHub achievements and developer topics" width="100%" />
     </td>
   </tr>
 </table>
