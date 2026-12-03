@@ -15,9 +15,84 @@ jobs:
   github-metrics:
     runs-on: ubuntu-latest
     steps:
+      - name: Patch Metrics Container for Current GitHub & Spotify APIs
+        run: |
+          docker pull ghcr.io/lowlighter/metrics:v3.34-beta
+          cat << 'EOF' > /tmp/patch-metrics.mjs
+          import fs from "fs";
+
+          function patch(file, target, replacement) {
+            const src = fs.readFileSync(file, "utf8");
+            if (!src.includes(target)) {
+              throw new Error(`Patch target not found in ${file}: ${target}`);
+            }
+            fs.writeFileSync(file, src.replace(target, replacement));
+            console.log(`Patched ${file}`);
+          }
+
+          patch(
+            "/metrics/source/plugins/achievements/queries/achievements.graphql",
+            "projects(first: 1, orderBy: {field: CREATED_AT, direction: ASC})",
+            "projects:projectsV2(first: 1)"
+          );
+          patch(
+            "/metrics/source/plugins/achievements/queries/organizations.graphql",
+            "projects(first: 1, orderBy: {field: CREATED_AT, direction: ASC})",
+            "projects:projectsV2(first: 1)"
+          );
+          patch(
+            "/metrics/source/plugins/habits/index.mjs",
+            ".flatMap(({payload}) => payload.commits)",
+            ".flatMap(({payload, repo}) => payload.commits ?? (payload.head ? [{url: `/repos/${repo.name}/commits/${payload.head}`, author: {login}}] : []))"
+          );
+          patch(
+            "/metrics/source/plugins/habits/index.mjs",
+            "rest.request(commit)",
+            "rest.request(commit.url ?? commit)"
+          );
+          patch(
+            "/metrics/source/plugins/languages/analyzer/recent.mjs",
+            ".flatMap(({payload}) => payload.commits)",
+            ".flatMap(({payload, repo}) => payload.commits ?? (payload.head ? [{url: `/repos/${repo.name}/commits/${payload.head}`, committer: {email: ''}}] : []))"
+          );
+          patch(
+            "/metrics/source/plugins/languages/analyzer/recent.mjs",
+            ".filter(({committer}) => filters.text(committer?.email, this.authoring, {debug: false}))",
+            ".filter(({committer}) => (!committer?.email) || filters.text(committer.email, this.authoring, {debug: false}))"
+          );
+          patch(
+            "/metrics/source/plugins/activity/index.mjs",
+            "let {size, commits, ref} = payload",
+            `let {size, commits, ref, head} = payload
+              if (!commits) {
+                if (!head)
+                  return null
+                let message = \`Pushed to \${ref?.replace("refs/heads/", "") ?? "branch"}\`
+                try {
+                  const [owner, name] = repo.split("/")
+                  const {data: commitData} = await rest.repos.getCommit({owner, repo: name, ref: head})
+                  message = commitData?.commit?.message ?? message
+                } catch {}
+                return {type: "push", actor, timestamp, repo, size: size ?? 1, branch: ref?.match(/refs.heads.(?<branch>.*)/)?.groups?.branch ?? null, commits: [{sha: head.substring(0, 7), message}]}
+              }`
+          );
+          patch(
+            "/metrics/source/plugins/music/index.mjs",
+            String.raw`window.getComputedStyle(document.querySelector("div[style^='--image-src:']") ?? null)?.backgroundImage.match(/^url\("(?<url>https:...+)"\)$/)?.groups?.url ?? null`,
+            String.raw`(() => { const el = document.querySelector("div[style^='--image-src:']"); return el ? window.getComputedStyle(el)?.backgroundImage?.match(/^url\("(?<url>https:...+)"\)$/)?.groups?.url ?? null : document.querySelector("img[src*='scdn.co']")?.src ?? null; })()`
+          );
+          EOF
+          cat << 'EOF' > /tmp/Dockerfile.patch
+          FROM ghcr.io/lowlighter/metrics:v3.34-beta
+          COPY patch-metrics.mjs /tmp/patch-metrics.mjs
+          RUN node /tmp/patch-metrics.mjs && rm /tmp/patch-metrics.mjs
+          EOF
+          docker build -t metrics:3.34.0 -f /tmp/Dockerfile.patch /tmp
+
       - name: Base Metrics (Profile, Lines & Follow-up)
         uses: lowlighter/metrics@latest
         with:
+          use_prebuilt_image: no
           filename: metrics.base.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: Tejas0113
@@ -26,6 +101,7 @@ jobs:
           config_display: large
           config_timezone: Asia/Kolkata
           plugin_lines: yes
+          plugin_lines_delay: 2
           plugin_followup: yes
           plugin_followup_sections: repositories, user
           extras_css: |
@@ -37,6 +113,7 @@ jobs:
       - name: 3D Isometric Commit Calendar
         uses: lowlighter/metrics@latest
         with:
+          use_prebuilt_image: no
           filename: metrics.isocalendar.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: Tejas0113
@@ -53,6 +130,7 @@ jobs:
       - name: Detailed Languages Breakdown
         uses: lowlighter/metrics@latest
         with:
+          use_prebuilt_image: no
           filename: metrics.languages.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: Tejas0113
@@ -63,7 +141,7 @@ jobs:
           plugin_languages_indepth: yes
           plugin_languages_sections: most-used, recently-used
           plugin_languages_limit: 8
-          plugin_languages_other: yes
+          plugin_languages_other: no
           extras_css: |
             svg { color: #8b949e; }
             .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
@@ -73,6 +151,7 @@ jobs:
       - name: Coding Habits & Activity Charts
         uses: lowlighter/metrics@latest
         with:
+          use_prebuilt_image: no
           filename: metrics.habits.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: Tejas0113
@@ -91,6 +170,7 @@ jobs:
       - name: Achievements & Mastered Topics
         uses: lowlighter/metrics@latest
         with:
+          use_prebuilt_image: no
           filename: metrics.achievements.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: Tejas0113
@@ -113,6 +193,7 @@ jobs:
       - name: Featured & Pinned Repositories
         uses: lowlighter/metrics@latest
         with:
+          use_prebuilt_image: no
           filename: metrics.repositories.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: Tejas0113
@@ -131,6 +212,7 @@ jobs:
       - name: Recent Activity Feed
         uses: lowlighter/metrics@latest
         with:
+          use_prebuilt_image: no
           filename: metrics.activity.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: Tejas0113
@@ -151,6 +233,7 @@ jobs:
       - name: Spotify Soundtrack
         uses: lowlighter/metrics@latest
         with:
+          use_prebuilt_image: no
           filename: metrics.music.svg
           token: NOT_NEEDED
           user: Tejas0113
@@ -175,6 +258,7 @@ jobs:
         if: ${{ vars.LEETCODE_USERNAME != '' }}
         uses: lowlighter/metrics@latest
         with:
+          use_prebuilt_image: no
           filename: metrics.leetcode.svg
           token: NOT_NEEDED
           user: Tejas0113
