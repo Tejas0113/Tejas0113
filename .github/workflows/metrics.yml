@@ -1,0 +1,191 @@
+name: Metrics
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Base Metrics (Profile, Lines & Follow-up)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.base.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: Tejas0113
+          base: header, activity, community, repositories, metadata
+          base_indepth: yes
+          config_display: large
+          config_timezone: Asia/Kolkata
+          plugin_lines: yes
+          plugin_followup: yes
+          plugin_followup_sections: repositories, user
+          extras_css: |
+            svg { color: #8b949e; }
+            .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
+            h1, h2, h3 { color: #58a6ff !important; }
+            .field svg { fill: #8b949e; }
+
+      - name: 3D Isometric Commit Calendar
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.isocalendar.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: Tejas0113
+          base: ""
+          config_timezone: Asia/Kolkata
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          extras_css: |
+            svg { color: #8b949e; }
+            .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
+            h1, h2, h3 { color: #58a6ff !important; }
+            .field svg { fill: #8b949e; }
+
+      - name: Detailed Languages Breakdown
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.languages.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: Tejas0113
+          base: ""
+          config_timezone: Asia/Kolkata
+          plugin_languages: yes
+          plugin_languages_details: bytes-size, percentage
+          plugin_languages_indepth: yes
+          plugin_languages_sections: most-used, recently-used
+          plugin_languages_limit: 8
+          plugin_languages_other: yes
+          extras_css: |
+            svg { color: #8b949e; }
+            .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
+            h1, h2, h3 { color: #58a6ff !important; }
+            .field svg { fill: #8b949e; }
+
+      - name: Coding Habits & Activity Charts
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.habits.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: Tejas0113
+          base: ""
+          config_timezone: Asia/Kolkata
+          plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+          extras_css: |
+            svg { color: #8b949e; }
+            .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
+            h1, h2, h3 { color: #58a6ff !important; }
+            .field svg { fill: #8b949e; }
+
+      - name: Achievements & Mastered Topics
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.achievements.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: Tejas0113
+          base: ""
+          config_timezone: Asia/Kolkata
+          plugin_achievements: yes
+          plugin_achievements_threshold: C
+          plugin_achievements_display: compact
+          plugin_topics: yes
+          plugin_topics_mode: mastered
+          plugin_topics_sort: stars
+          plugin_topics_limit: 12
+          config_order: achievements, topics
+          extras_css: |
+            svg { color: #8b949e; }
+            .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
+            h1, h2, h3 { color: #58a6ff !important; }
+            .field svg { fill: #8b949e; }
+
+      - name: Featured & Pinned Repositories
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.repositories.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: Tejas0113
+          base: ""
+          config_display: large
+          config_timezone: Asia/Kolkata
+          plugin_repositories: yes
+          plugin_repositories_featured: S.P.E.A.R., TypeSpeed-1.0, Gully-Score-1.0, Shortly
+          plugin_repositories_pinned: 4
+          extras_css: |
+            svg { color: #8b949e; }
+            .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
+            h1, h2, h3 { color: #58a6ff !important; }
+            .field svg { fill: #8b949e; }
+
+      - name: Recent Activity Feed
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.activity.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: Tejas0113
+          base: ""
+          config_display: large
+          config_timezone: Asia/Kolkata
+          plugin_activity: yes
+          plugin_activity_limit: 7
+          plugin_activity_days: 30
+          plugin_activity_filter: all
+          plugin_activity_timestamps: yes
+          extras_css: |
+            svg { color: #8b949e; }
+            .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
+            h1, h2, h3 { color: #58a6ff !important; }
+            .field svg { fill: #8b949e; }
+
+      - name: Spotify Soundtrack
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.music.svg
+          token: NOT_NEEDED
+          user: Tejas0113
+          base: ""
+          config_display: large
+          config_timezone: Asia/Kolkata
+          plugin_music: yes
+          plugin_music_playlist: https://open.spotify.com/embed/playlist/75yPP8EfJQtPeVaUGiqcTF
+          plugin_music_limit: 4
+          # To switch to live recently-played tracks, add SPOTIFY_TOKENS ("client_id, client_secret, refresh_token")
+          # to repository Secrets and uncomment the lines below (removing plugin_music_playlist):
+          # plugin_music_provider: spotify
+          # plugin_music_mode: recent
+          # plugin_music_token: ${{ secrets.SPOTIFY_TOKENS }}
+          extras_css: |
+            svg { color: #8b949e; }
+            .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
+            h1, h2, h3 { color: #58a6ff !important; }
+            .field svg { fill: #8b949e; }
+
+      - name: LeetCode Statistics
+        if: ${{ vars.LEETCODE_USERNAME != '' }}
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.leetcode.svg
+          token: NOT_NEEDED
+          user: Tejas0113
+          base: ""
+          config_display: large
+          config_timezone: Asia/Kolkata
+          plugin_leetcode: yes
+          plugin_leetcode_user: ${{ vars.LEETCODE_USERNAME }}
+          plugin_leetcode_sections: solved, skills, recent
+          extras_css: |
+            svg { color: #8b949e; }
+            .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
+            h1, h2, h3 { color: #58a6ff !important; }
+            .field svg { fill: #8b949e; }
