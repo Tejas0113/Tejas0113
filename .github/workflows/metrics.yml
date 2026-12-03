@@ -21,14 +21,31 @@ jobs:
           cat << 'EOF' > /tmp/patch-metrics.mjs
           import fs from "fs";
 
-          function patch(file, target, replacement) {
+          function patch(file, target, replacement, all = false) {
             const src = fs.readFileSync(file, "utf8");
             if (!src.includes(target)) {
               throw new Error(`Patch target not found in ${file}: ${target}`);
             }
-            fs.writeFileSync(file, src.replace(target, replacement));
+            fs.writeFileSync(file, all ? src.replaceAll(target, replacement) : src.replace(target, replacement));
             console.log(`Patched ${file}`);
           }
+
+          patch(
+            "/metrics/source/plugins/lines/index.mjs",
+            "const contributors = stats.filter(({author}) => (context.mode === \"repository\") || (context.mode === \"organization\") ? true : author?.login?.toLocaleLowerCase() === login.toLocaleLowerCase())",
+            "const contributors = stats.filter((c) => c?.author && ((context.mode === \"repository\") || (context.mode === \"organization\") ? true : c.author?.login?.toLocaleLowerCase() === login.toLocaleLowerCase()))"
+          );
+          patch(
+            "/metrics/source/plugins/lines/index.mjs",
+            "contributor.author.login",
+            "contributor.author?.login ?? 'unknown'"
+          );
+          patch(
+            "/metrics/source/templates/classic/partials/lines.ejs",
+            "plugins.lines.sections.includes",
+            "plugins.lines.sections?.includes",
+            true
+          );
 
           patch(
             "/metrics/source/plugins/achievements/queries/achievements.graphql",
@@ -102,6 +119,8 @@ jobs:
           config_timezone: Asia/Kolkata
           plugin_lines: yes
           plugin_lines_delay: 2
+          retries: 1
+          retries_delay: 5
           plugin_followup: yes
           plugin_followup_sections: repositories, user
           extras_css: |
