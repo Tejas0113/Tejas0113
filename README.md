@@ -115,8 +115,6 @@
   </tr>
 </table>
 
-<img src="/metrics.activity.svg" alt="Recent GitHub activity feed" width="100%" />
-
 <img src="/metrics.music.svg" alt="Spotify coding soundtrack playlist highlights" width="100%" />
 
 </div>
