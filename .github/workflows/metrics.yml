@@ -7,6 +7,8 @@ on:
   push:
     branches:
       - main
+    paths:
+      - ".github/workflows/metrics.yml"
 
 permissions:
   contents: write
@@ -46,7 +48,6 @@ jobs:
             "plugins.lines.sections?.includes",
             true
           );
-
           patch(
             "/metrics/source/plugins/achievements/queries/achievements.graphql",
             "projects(first: 1, orderBy: {field: CREATED_AT, direction: ASC})",
@@ -126,7 +127,7 @@ jobs:
           extras_css: |
             svg { color: #8b949e; }
             .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
-            h1, h2, h3 { color: #58a6ff !important; }
+            h1, h2, h3 { color: #e6edf3 !important; }
             .field svg { fill: #8b949e; }
 
       - name: 3D Isometric Commit Calendar
@@ -144,14 +145,14 @@ jobs:
           extras_css: |
             svg { color: #8b949e; }
             .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 14px 16px; margin: 2px; box-sizing: border-box; overflow: hidden; }
-            h1, h2, h3 { color: #58a6ff !important; }
+            h1, h2, h3 { color: #e6edf3 !important; }
             .field svg { fill: #8b949e; }
           extras_js: |
             for (const {a, b} of [
-              {a:"#216e39", b:"#58a6ff"},
-              {a:"#30a14e", b:"#388bfd"},
-              {a:"#40c463", b:"#1f6feb"},
-              {a:"#9be9a8", b:"#0c2d6b"},
+              {a:"#216e39", b:"#39d353"},
+              {a:"#30a14e", b:"#26a641"},
+              {a:"#40c463", b:"#006d32"},
+              {a:"#9be9a8", b:"#0e4429"},
               {a:"#ebedf0", b:"#161b22"},
             ])
               document.querySelectorAll(`svg g [fill="${a}"]`).forEach(node => node.setAttribute("fill", b))
@@ -168,14 +169,13 @@ jobs:
           plugin_languages: yes
           plugin_languages_details: bytes-size, percentage
           plugin_languages_indepth: yes
-          plugin_languages_sections: most-used, recently-used
-          plugin_languages_recent_days: 30
+          plugin_languages_sections: most-used
           plugin_languages_limit: 8
           plugin_languages_other: no
           extras_css: |
             svg { color: #8b949e; }
             .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
-            h1, h2, h3 { color: #58a6ff !important; }
+            h1, h2, h3 { color: #e6edf3 !important; }
             .field svg { fill: #8b949e; }
 
       - name: Coding Habits & Activity Charts
@@ -195,10 +195,10 @@ jobs:
           extras_css: |
             svg { color: #8b949e; }
             .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
-            h1, h2, h3 { color: #58a6ff !important; }
+            h1, h2, h3 { color: #e6edf3 !important; }
             .field svg { fill: #8b949e; }
 
-      - name: Achievements & Mastered Topics
+      - name: Achievements
         uses: lowlighter/metrics@latest
         with:
           use_prebuilt_image: no
@@ -210,15 +210,10 @@ jobs:
           plugin_achievements: yes
           plugin_achievements_threshold: C
           plugin_achievements_display: compact
-          plugin_topics: yes
-          plugin_topics_mode: starred
-          plugin_topics_sort: stars
-          plugin_topics_limit: 12
-          config_order: achievements, topics
           extras_css: |
             svg { color: #8b949e; }
             .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
-            h1, h2, h3 { color: #58a6ff !important; }
+            h1, h2, h3 { color: #e6edf3 !important; }
             .field svg { fill: #8b949e; }
 
       - name: Featured & Pinned Repositories
@@ -237,7 +232,7 @@ jobs:
           extras_css: |
             svg { color: #8b949e; }
             .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
-            h1, h2, h3 { color: #58a6ff !important; }
+            h1, h2, h3 { color: #e6edf3 !important; }
             .field svg { fill: #8b949e; }
 
       - name: Recent Activity Feed
@@ -258,7 +253,7 @@ jobs:
           extras_css: |
             svg { color: #8b949e; }
             .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
-            h1, h2, h3 { color: #58a6ff !important; }
+            h1, h2, h3 { color: #e6edf3 !important; }
             .field svg { fill: #8b949e; }
 
       - name: Spotify Soundtrack
@@ -274,15 +269,10 @@ jobs:
           plugin_music: yes
           plugin_music_playlist: https://open.spotify.com/embed/playlist/75yPP8EfJQtPeVaUGiqcTF
           plugin_music_limit: 4
-          # To switch to live recently-played tracks, add SPOTIFY_TOKENS ("client_id, client_secret, refresh_token")
-          # to repository Secrets and uncomment the lines below (removing plugin_music_playlist):
-          # plugin_music_provider: spotify
-          # plugin_music_mode: recent
-          # plugin_music_token: ${{ secrets.SPOTIFY_TOKENS }}
           extras_css: |
             svg { color: #8b949e; }
             .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
-            h1, h2, h3 { color: #58a6ff !important; }
+            h1, h2, h3 { color: #e6edf3 !important; }
             .field svg { fill: #8b949e; }
 
       - name: LeetCode Statistics
@@ -302,5 +292,5 @@ jobs:
           extras_css: |
             svg { color: #8b949e; }
             .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
-            h1, h2, h3 { color: #58a6ff !important; }
+            h1, h2, h3 { color: #e6edf3 !important; }
             .field svg { fill: #8b949e; }

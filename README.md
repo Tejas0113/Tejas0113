@@ -1,43 +1,45 @@
 <div align="center">
 
-<img src="/assets/hero.svg" alt="Tejas Namde — Cybersecurity, Full-Stack &amp; Web Engineering" width="100%" />
-
-<br />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Tejas%20Namde&fontSize=46&fontColor=FFFFFF&fontAlign=50&fontAlignY=38&desc=Cybersecurity%20%E2%80%A2%20Full-Stack%20%26%20Web%20Developer&descSize=16&descAlign=50&descAlignY=60&theme=cobalt" alt="Tejas Namde header" />
 
 <a href="https://www.linkedin.com/in/tejas-namde-976036268/">
-  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzU4YTZmZiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0y.Nzl2OC4zN2gyLjc5di00LjkzYzAtLjc3LjYyLTEuNCAxLjM5LTEuNGExLjQgMS40IDAgMCAxIDEuNCAxLjR2NC45M2gyLjc1TTYuODggOC41NmExLjY4IDEuNjggMCAwIDAgMS42OC0xLjY4YzAtLjkzLS43NS0xLjY5LTEuNjgtMS42OWExLjY5IDEuNjkgMCAwIDAtMS42OSAxLjY5YzAgLjkzLjc2IDEuNjggMS42OSAxLjY4bTEuMzkgOS45NHYtOC4zN0g1LjV2OC4zN2gyLjc3eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="https://www.instagram.com/tejas_0781">
-  <img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=f472b6" alt="Instagram" />
+  <img src="https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=f472b6" alt="Instagram" />
 </a>
 <a href="https://open.spotify.com/user/31dj5h4fmvix3nbvgnlwb6ljidge">
-  <img src="https://img.shields.io/badge/Spotify-0d1117?style=for-the-badge&logo=spotify&logoColor=1db954" alt="Spotify" />
+  <img src="https://img.shields.io/badge/Spotify-161b22?style=for-the-badge&logo=spotify&logoColor=1db954" alt="Spotify" />
 </a>
-<a href="https://github.com/Tejas0113?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-29-0d1117?style=for-the-badge&logo=github&logoColor=c9d1d9" alt="GitHub Repositories" />
-</a>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=Tejas0113.Tejas0113&left_color=%23161b22&right_color=%23238636" alt="Profile views" />
 
 </div>
 
 ---
 
-### Focus & Engineering
+### About & Focus
 
-- **Cybersecurity & AI Defense:** Building [**S.P.E.A.R.**](https://github.com/Tejas0113/S.P.E.A.R.) (*Systemic Prevention, Elite Awareness & Resilience*) — an AI-powered cybercrime defense and scam intelligence platform — alongside security-focused web tooling.
-- **Full-Stack & Web Engineering:** Shipping responsive, interactive web applications with **TypeScript, React, Next.js, Vite, Tailwind CSS, Express, Prisma, and Supabase** — including **TypeSpeed 1.0**, **Gully-Score 1.0**, **Shortly**, **Focus**, **FileForage**, **Liquid Flow Cursor**, and **Civica**.
-- **Python, ML & Automation:** Building supervised classification pipelines (`scikit-learn`, `pandas`, `numpy`), computer-vision prototypes, and CLI automation (`30_days_Python_Challenge`, `DecodeLabs-Project-2`).
+<table>
+  <tr>
+    <td width="68%" valign="top">
+      <ul>
+        <li><strong>Cybersecurity &amp; AI Defense:</strong> Building <a href="https://github.com/Tejas0113/S.P.E.A.R."><strong>S.P.E.A.R.</strong></a> (<em>Systemic Prevention, Elite Awareness &amp; Resilience</em>) — a full-stack AI cybercrime defense and scam intelligence platform.</li>
+        <li><strong>Full-Stack &amp; Web Engineering:</strong> Shipping responsive web apps with <strong>TypeScript, React, Next.js, Vite, Tailwind CSS, Express, Prisma, and Supabase</strong> — including <strong>TypeSpeed 1.0</strong>, <strong>Gully-Score 1.0</strong>, <strong>Shortly</strong>, <strong>Focus</strong>, <strong>FileForage</strong>, <strong>Liquid Flow Cursor</strong>, and <strong>Civica</strong>.</li>
+        <li><strong>Python, ML &amp; Tooling:</strong> Building supervised ML classifiers (<code>scikit-learn</code>, <code>pandas</code>, <code>numpy</code>), computer-vision experiments, and CLI tools from Mumbai, India (B.Tech CSE 2026–2030).</li>
+      </ul>
+    </td>
+    <td width="32%" align="center" valign="middle">
+      <img height="185" src="https://i.imgflip.com/65efzo.gif" alt="Developer coding animation" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### Tech Stack
 
 <div align="center">
-  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=3178c6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=3776ab" alt="Python" />
-  <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=61dafb" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=ffffff" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0d1117?style=flat-square&logo=tailwindcss&logoColor=38bdf8" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Express-0d1117?style=flat-square&logo=express&logoColor=ffffff" alt="Express" />
-  <img src="https://img.shields.io/badge/Prisma-0d1117?style=flat-square&logo=prisma&logoColor=5a67d8" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=3ecf8e" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Gemini_API-0d1117?style=flat-square&logo=googlegemini&logoColor=8e75b2" alt="Gemini API" />
-  <img src="https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=ffffff" alt="Vercel" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,tailwind,nodejs,express,prisma,supabase,git,linux,docker,vercel&perline=14&theme=dark" alt="Tech Stack: Python, TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, Prisma, Supabase, Git, Linux, Docker, Vercel" />
 </div>
 
 ---
@@ -85,6 +87,18 @@
 
 ---
 
+### Contribution Arcade
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tejas0113/Tejas0113/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tejas0113/Tejas0113/output/pacman-contribution-graph.svg">
+    <img alt="Tejas0113 Pac-Man contribution graph" src="https://raw.githubusercontent.com/Tejas0113/Tejas0113/output/pacman-contribution-graph.svg" width="100%" />
+  </picture>
+</div>
+
+---
+
 ### Developer Metrics Dashboard
 
 <div align="center">
@@ -105,7 +119,7 @@
       <img src="/metrics.habits.svg" alt="Coding habits, active hours, and weekly commit distribution" width="100%" />
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="/metrics.achievements.svg" alt="GitHub achievements and developer topics" width="100%" />
+      <img src="/metrics.achievements.svg" alt="GitHub achievements" width="100%" />
     </td>
   </tr>
 </table>
@@ -116,4 +130,8 @@
 
 <img src="/metrics.music.svg" alt="Spotify coding soundtrack playlist highlights" width="100%" />
 
+</div>
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&theme=cobalt" alt="Footer wave" />
 </div>
