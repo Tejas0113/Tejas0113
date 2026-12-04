@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="168" viewBox="0 0 960 168" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#161b22" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#238636" stop-opacity="0" />
+      <stop offset="30%" stop-color="#3fb950" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#e6edf3" stop-opacity="0.85" />
+      <stop offset="70%" stop-color="#3fb950" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#238636" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="959" height="167" rx="12" fill="url(#bg)" stroke="#30363d" />
+  <rect x="80" y="1" width="800" height="1.5" fill="url(#line)" />
+
+  <text x="480" y="52" text-anchor="middle" fill="#3fb950" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.2">
+    CYBERSECURITY  ·  FULL-STACK  ·  WEB ENGINEERING
+  </text>
+
+  <text x="480" y="98" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="0.4">
+    Tejas Namde
+  </text>
+
+  <text x="480" y="130" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">
+    Building. Breaking. Securing. Learning.  ·  Mumbai, India  ·  B.Tech CSE (2026–2030)
+  </text>
+</svg>

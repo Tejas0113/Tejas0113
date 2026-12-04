@@ -1,6 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&text=Tejas%20Namde&fontSize=46&fontColor=FFFFFF&fontAlign=50&fontAlignY=38&desc=Cybersecurity%20%E2%80%A2%20Full-Stack%20%26%20Web%20Developer&descSize=16&descAlign=50&descAlignY=60&theme=cobalt" alt="Tejas Namde header" />
+<img src="/assets/hero.svg" alt="Tejas Namde — Cybersecurity, Full-Stack &amp; Web Engineering" width="100%" />
+
+<br />
 
 <a href="https://www.linkedin.com/in/tejas-namde-976036268/">
   <img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logoColor=white" alt="LinkedIn" />
@@ -11,28 +13,19 @@
 <a href="https://open.spotify.com/user/31dj5h4fmvix3nbvgnlwb6ljidge">
   <img src="https://img.shields.io/badge/Spotify-161b22?style=for-the-badge&logo=spotify&logoColor=1db954" alt="Spotify" />
 </a>
-<img src="https://visitor-badge.laobi.icu/badge?page_id=Tejas0113.Tejas0113&left_color=%23161b22&right_color=%23238636" alt="Profile views" />
+<a href="https://github.com/Tejas0113?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-29-161b22?style=for-the-badge&logo=github&logoColor=e6edf3" alt="GitHub Repositories" />
+</a>
 
 </div>
 
 ---
 
-### About & Focus
+### Focus & Engineering
 
-<table>
-  <tr>
-    <td width="68%" valign="top">
-      <ul>
-        <li><strong>Cybersecurity &amp; AI Defense:</strong> Building <a href="https://github.com/Tejas0113/S.P.E.A.R."><strong>S.P.E.A.R.</strong></a> (<em>Systemic Prevention, Elite Awareness &amp; Resilience</em>) — a full-stack AI cybercrime defense and scam intelligence platform.</li>
-        <li><strong>Full-Stack &amp; Web Engineering:</strong> Shipping responsive web apps with <strong>TypeScript, React, Next.js, Vite, Tailwind CSS, Express, Prisma, and Supabase</strong> — including <strong>TypeSpeed 1.0</strong>, <strong>Gully-Score 1.0</strong>, <strong>Shortly</strong>, <strong>Focus</strong>, <strong>FileForage</strong>, <strong>Liquid Flow Cursor</strong>, and <strong>Civica</strong>.</li>
-        <li><strong>Python, ML &amp; Tooling:</strong> Building supervised ML classifiers (<code>scikit-learn</code>, <code>pandas</code>, <code>numpy</code>), computer-vision experiments, and CLI tools from Mumbai, India (B.Tech CSE 2026–2030).</li>
-      </ul>
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <img height="185" src="https://i.imgflip.com/65efzo.gif" alt="Developer coding animation" />
-    </td>
-  </tr>
-</table>
+- **Cybersecurity & AI Defense:** Building [**S.P.E.A.R.**](https://github.com/Tejas0113/S.P.E.A.R.) (*Systemic Prevention, Elite Awareness & Resilience*) — an AI-powered cybercrime defense and scam intelligence platform — alongside security-focused web tooling.
+- **Full-Stack & Web Engineering:** Shipping responsive, interactive web applications with **TypeScript, React, Next.js, Vite, Tailwind CSS, Express, Prisma, and Supabase** — including **TypeSpeed 1.0**, **Gully-Score 1.0**, **Shortly**, **Focus**, **FileForage**, **Liquid Flow Cursor**, and **Civica**.
+- **Python, ML & Automation:** Building supervised classification pipelines (`scikit-learn`, `pandas`, `numpy`), computer-vision prototypes, and CLI automation (`30_days_Python_Challenge`, `DecodeLabs-Project-2`).
 
 ---
 
@@ -130,8 +123,4 @@
 
 <img src="/metrics.music.svg" alt="Spotify coding soundtrack playlist highlights" width="100%" />
 
-</div>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&theme=cobalt" alt="Footer wave" />
 </div>
