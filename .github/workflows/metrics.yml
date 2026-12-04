@@ -143,6 +143,7 @@ jobs:
           user: Tejas0113
           base: ""
           config_timezone: Asia/Kolkata
+          config_padding: 0, 8 + 12%
           plugin_languages: yes
           plugin_languages_details: bytes-size, percentage
           plugin_languages_indepth: yes
@@ -154,6 +155,49 @@ jobs:
             .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
             h1, h2, h3 { color: #e6edf3 !important; }
             .field svg { fill: #8b949e; }
+          extras_js: |
+            document.querySelectorAll("svg.bar").forEach(bar => {
+              const slices = [...bar.querySelectorAll("rect[mask]")]
+                .map(r => ({ w: parseFloat(r.getAttribute("width") || "0"), fill: r.getAttribute("fill") || "#959da5" }))
+                .filter(s => s.w > 0);
+              const total = slices.reduce((a, b) => a + b.w, 0);
+              if (!total) return;
+              const ns = "http://www.w3.org/2000/svg";
+              const pie = document.createElementNS(ns, "svg");
+              pie.setAttribute("xmlns", ns);
+              pie.setAttribute("width", "440");
+              pie.setAttribute("height", "160");
+              pie.setAttribute("viewBox", "0 0 440 160");
+              pie.setAttribute("style", "margin: 8px 0 6px;");
+              const cx = 220, cy = 80, r = 68;
+              let angle = -Math.PI / 2;
+              for (const s of slices) {
+                const frac = s.w / total;
+                if (frac >= 0.999) {
+                  const c = document.createElementNS(ns, "circle");
+                  c.setAttribute("cx", cx);
+                  c.setAttribute("cy", cy);
+                  c.setAttribute("r", r);
+                  c.setAttribute("fill", s.fill);
+                  c.setAttribute("stroke", "#0d1117");
+                  c.setAttribute("stroke-width", "2");
+                  pie.appendChild(c);
+                  break;
+                }
+                const end = angle + frac * 2 * Math.PI;
+                const x1 = cx + r * Math.cos(angle), y1 = cy + r * Math.sin(angle);
+                const x2 = cx + r * Math.cos(end), y2 = cy + r * Math.sin(end);
+                const large = frac > 0.5 ? 1 : 0;
+                const p = document.createElementNS(ns, "path");
+                p.setAttribute("d", `M ${cx} ${cy} L ${x1.toFixed(2)} ${y1.toFixed(2)} A ${r} ${r} 0 ${large} 1 ${x2.toFixed(2)} ${y2.toFixed(2)} Z`);
+                p.setAttribute("fill", s.fill);
+                p.setAttribute("stroke", "#0d1117");
+                p.setAttribute("stroke-width", "2");
+                pie.appendChild(p);
+                angle = end;
+              }
+              bar.replaceWith(pie);
+            });
 
       - name: Coding Habits & Activity Charts
         uses: lowlighter/metrics@latest
