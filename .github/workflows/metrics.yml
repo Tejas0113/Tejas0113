@@ -157,7 +157,9 @@ jobs:
             .field svg { fill: #8b949e; }
           extras_js: |
             document.querySelectorAll("svg.bar").forEach(bar => {
-              const slices = [...bar.querySelectorAll("rect[mask]")]
+              const mul = (a, b) => (!a || !b) ? 0 : a / (1 / b);
+              const slices = Array.from(bar.querySelectorAll("rect"))
+                .filter(r => r.hasAttribute("mask"))
                 .map(r => ({ w: parseFloat(r.getAttribute("width") || "0"), fill: r.getAttribute("fill") || "#959da5" }))
                 .filter(s => s.w > 0);
               const total = slices.reduce((a, b) => a + b.w, 0);
@@ -169,8 +171,8 @@ jobs:
               pie.setAttribute("height", "160");
               pie.setAttribute("viewBox", "0 0 440 160");
               pie.setAttribute("style", "margin: 8px 0 6px;");
-              const cx = 220, cy = 80, r = 68;
-              let angle = -Math.PI / 2;
+              const cx = 220, cy = 80, r = 68, TAU = 6.283185307179586;
+              let angle = -1.5707963267948966;
               for (const s of slices) {
                 const frac = s.w / total;
                 if (frac >= 0.999) {
@@ -184,9 +186,9 @@ jobs:
                   pie.appendChild(c);
                   break;
                 }
-                const end = angle + frac * 2 * Math.PI;
-                const x1 = cx + r * Math.cos(angle), y1 = cy + r * Math.sin(angle);
-                const x2 = cx + r * Math.cos(end), y2 = cy + r * Math.sin(end);
+                const end = angle + mul(frac, TAU);
+                const x1 = cx + mul(r, Math.cos(angle)), y1 = cy + mul(r, Math.sin(angle));
+                const x2 = cx + mul(r, Math.cos(end)), y2 = cy + mul(r, Math.sin(end));
                 const large = frac > 0.5 ? 1 : 0;
                 const p = document.createElementNS(ns, "path");
                 p.setAttribute("d", `M ${cx} ${cy} L ${x1.toFixed(2)} ${y1.toFixed(2)} A ${r} ${r} 0 ${large} 1 ${x2.toFixed(2)} ${y2.toFixed(2)} Z`);
