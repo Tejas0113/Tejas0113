@@ -186,7 +186,9 @@ jobs:
           config_timezone: Asia/Kolkata
           plugin_achievements: yes
           plugin_achievements_threshold: C
-          plugin_achievements_display: compact
+          plugin_achievements_secrets: no
+          plugin_achievements_display: detailed
+          plugin_achievements_only: developer, forker, follower, contributor
           extras_css: |
             svg { color: #8b949e; }
             .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
