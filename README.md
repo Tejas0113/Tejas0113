@@ -96,8 +96,6 @@
 
 <div align="center">
 
-<img src="/metrics.base.svg" alt="Tejas Namde GitHub overview, lines of code changed, and issue/PR follow-up metrics" width="100%" />
-
 <table>
   <tr>
     <td width="50%" align="center" valign="top">

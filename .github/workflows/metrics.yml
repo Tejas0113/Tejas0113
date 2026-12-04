@@ -107,29 +107,6 @@ jobs:
           EOF
           docker build -t metrics:3.34.0 -f /tmp/Dockerfile.patch /tmp
 
-      - name: Base Metrics (Profile, Lines & Follow-up)
-        uses: lowlighter/metrics@latest
-        with:
-          use_prebuilt_image: no
-          filename: metrics.base.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: Tejas0113
-          base: header, activity, community, repositories, metadata
-          base_indepth: yes
-          config_display: large
-          config_timezone: Asia/Kolkata
-          plugin_lines: yes
-          plugin_lines_delay: 2
-          retries: 1
-          retries_delay: 5
-          plugin_followup: yes
-          plugin_followup_sections: repositories, user
-          extras_css: |
-            svg { color: #8b949e; }
-            .items-wrapper { background-color: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 12px 14px; margin: 2px; box-sizing: border-box; }
-            h1, h2, h3 { color: #e6edf3 !important; }
-            .field svg { fill: #8b949e; }
-
       - name: 3D Isometric Commit Calendar
         uses: lowlighter/metrics@latest
         with:
