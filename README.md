@@ -32,7 +32,7 @@
 ### Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,tailwind,nodejs,express,prisma,supabase,git,linux,docker,vercel&perline=14&theme=dark" alt="Tech Stack: Python, TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, Prisma, Supabase, Git, Linux, Docker, Vercel" />
+  <img src="https://skillicons.dev/icons?i=py,html,css,js,notion,figma&perline=6&theme=dark" alt="Tech Stack: Python, HTML, CSS, JavaScript, Notion, Figma" />
 </div>
 
 ---
