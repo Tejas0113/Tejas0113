@@ -23,9 +23,11 @@
 
 ### Focus & Engineering
 
-- **Cybersecurity & AI Defense:** Building [**S.P.E.A.R.**](https://github.com/Tejas0113/S.P.E.A.R.) (*Systemic Prevention, Elite Awareness & Resilience*) — an AI-powered cybercrime defense and scam intelligence platform — alongside security-focused web tooling.
-- **Full-Stack & Web Engineering:** Shipping responsive, interactive web applications with **TypeScript, React, Next.js, Vite, Tailwind CSS, Express, Prisma, and Supabase** — including **TypeSpeed 1.0**, **Gully-Score 1.0**, **Shortly**, **Focus**, **FileForage**, **Liquid Flow Cursor**, and **Civica**.
-- **Python, ML & Automation:** Building supervised classification pipelines (`scikit-learn`, `pandas`, `numpy`), computer-vision prototypes, and CLI automation (`30_days_Python_Challenge`, `DecodeLabs-Project-2`).
+- 🛡️ **Cybersecurity & AI Defense** — Building [**S.P.E.A.R.**](https://github.com/Tejas0113/S.P.E.A.R.), an AI-powered cybercrime defense and scam intelligence platform
+- ⚡ **Full-Stack & Web Engineering** — Shipping responsive apps with **TypeScript, React, Next.js, Tailwind CSS, Express, Prisma & Supabase**
+- 🚀 **Key Builds** — **TypeSpeed 1.0**, **Gully-Score 1.0**, **Shortly**, **Focus**, **FileForage**, **Liquid Flow Cursor**, and **Civica**
+- 🐍 **Python & Applied ML** — Developing data classifiers (`scikit-learn`, `pandas`, `numpy`), computer-vision prototypes, and CLI tools
+- 🎓 **Background** — B.Tech CSE (2026–2030) in Mumbai · Focused on offensive/defensive security and modern web architecture
 
 ---
 
