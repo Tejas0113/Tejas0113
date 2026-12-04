@@ -21,13 +21,13 @@
 
 ---
 
-### Focus & Engineering
+### About Me
 
-- 🛡️ **Cybersecurity & AI Defense** — Building [**S.P.E.A.R.**](https://github.com/Tejas0113/S.P.E.A.R.), an AI-powered cybercrime defense and scam intelligence platform
-- ⚡ **Full-Stack & Web Engineering** — Shipping responsive apps with **TypeScript, React, Next.js, Tailwind CSS, Express, Prisma & Supabase**
-- 🚀 **Key Builds** — **TypeSpeed 1.0**, **Gully-Score 1.0**, **Shortly**, **Focus**, **FileForage**, **Liquid Flow Cursor**, and **Civica**
-- 🐍 **Python & Applied ML** — Developing data classifiers (`scikit-learn`, `pandas`, `numpy`), computer-vision prototypes, and CLI tools
-- 🎓 **Background** — B.Tech CSE (2026–2030) in Mumbai · Focused on offensive/defensive security and modern web architecture
+- 👋 **Who I Am — Tejas Namde, a Cybersecurity Student, Full-Stack & Web Developer, and Python Builder from Mumbai, India**
+- 🎓 **Where & What I'm Studying — Pursuing B.Tech in Computer Science & Engineering (2026–2030) at ITM Skills University, Kharghar, focused on Cybersecurity, Web Architecture, Python & Generative AI**
+- 💡 **Interests — Offensive & defensive security, AI-powered scam/threat intelligence, interactive UI/UX design, Python automation, and LeetCode problem-solving**
+- 🛠️ **What I've Built — Real-world products including [S.P.E.A.R.](https://github.com/Tejas0113/S.P.E.A.R.), [TypeSpeed 1.0](https://github.com/Tejas0113/TypeSpeed-1.0), [Gully-Score 1.0](https://github.com/Tejas0113/Gully-Score-1.0), [Shortly](https://github.com/Tejas0113/Shortly), Focus, FileForage, Liquid Flow Cursor, and Civica**
+- ⚡ **Motto — Building. Breaking. Securing. Learning. Always shipping and leveling up**
 
 ---
 
