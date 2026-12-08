@@ -19,8 +19,8 @@ h1, h2, h3 { color: #e6edf3 !important; }
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 3.33mb of code in 594 edited files across 172 commits</small>
-                <svg xmlns="http://www.w3.org/2000/svg" width="440" height="160" viewBox="0 0 440 160" style="margin: 8px 0 6px;"><path d="M 220 80 L 220.00 12.00 A 68 68 0 0 1 263.56 132.21 Z" fill="#3572A5" stroke="#0d1117" stroke-width="2"/><path d="M 220 80 L 263.56 132.21 A 68 68 0 0 1 158.21 108.39 Z" fill="#e34c26" stroke="#0d1117" stroke-width="2"/><path d="M 220 80 L 158.21 108.39 A 68 68 0 0 1 162.63 43.49 Z" fill="#ededed" stroke="#0d1117" stroke-width="2"/><path d="M 220 80 L 162.63 43.49 A 68 68 0 0 1 200.99 14.71 Z" fill="#3178c6" stroke="#0d1117" stroke-width="2"/><path d="M 220 80 L 200.99 14.71 A 68 68 0 0 1 216.41 12.09 Z" fill="#663399" stroke="#0d1117" stroke-width="2"/><path d="M 220 80 L 216.41 12.09 A 68 68 0 0 1 220.00 12.00 Z" fill="#f1e05a" stroke="#0d1117" stroke-width="2"/></svg>
+                <small>estimation from 3.34mb of code in 598 edited files across 174 commits</small>
+                <svg xmlns="http://www.w3.org/2000/svg" width="440" height="160" viewBox="0 0 440 160" style="margin: 8px 0 6px;"><path d="M 220 80 L 220.00 12.00 A 68 68 0 0 1 263.96 131.88 Z" fill="#3572A5" stroke="#0d1117" stroke-width="2"/><path d="M 220 80 L 263.96 131.88 A 68 68 0 0 1 158.50 109.01 Z" fill="#e34c26" stroke="#0d1117" stroke-width="2"/><path d="M 220 80 L 158.50 109.01 A 68 68 0 0 1 162.16 44.24 Z" fill="#ededed" stroke="#0d1117" stroke-width="2"/><path d="M 220 80 L 162.16 44.24 A 68 68 0 0 1 200.00 15.01 Z" fill="#3178c6" stroke="#0d1117" stroke-width="2"/><path d="M 220 80 L 200.00 15.01 A 68 68 0 0 1 215.33 12.16 Z" fill="#663399" stroke="#0d1117" stroke-width="2"/><path d="M 220 80 L 215.33 12.16 A 68 68 0 0 1 220.00 12.00 Z" fill="#f1e05a" stroke="#0d1117" stroke-width="2"/></svg>
                 <div class="row fill-width">
                     <section>
                         <div class="field language details">
@@ -32,7 +32,7 @@ h1, h2, h3 { color: #e6edf3 !important; }
                             </div>
                             <small>
                                 <div>439 kB</div>
-                                <div>38.93%</div>
+                                <div>38.81%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -44,7 +44,7 @@ h1, h2, h3 { color: #e6edf3 !important; }
                             </div>
                             <small>
                                 <div>179 kB</div>
-                                <div>15.88%</div>
+                                <div>15.83%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -56,7 +56,7 @@ h1, h2, h3 { color: #e6edf3 !important; }
                             </div>
                             <small>
                                 <div>41.3 kB</div>
-                                <div>3.67%</div>
+                                <div>3.66%</div>
                             </small>
                         </div>
                     </section>
@@ -69,8 +69,8 @@ h1, h2, h3 { color: #e6edf3 !important; }
                                 HTML
                             </div>
                             <small>
-                                <div>329 kB</div>
-                                <div>29.21%</div>
+                                <div>330 kB</div>
+                                <div>29.17%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -82,7 +82,7 @@ h1, h2, h3 { color: #e6edf3 !important; }
                             </div>
                             <small>
                                 <div>129 kB</div>
-                                <div>11.47%</div>
+                                <div>11.43%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -93,8 +93,8 @@ h1, h2, h3 { color: #e6edf3 !important; }
                                 JavaScript
                             </div>
                             <small>
-                                <div>9.48 kB</div>
-                                <div>0.84%</div>
+                                <div>12.3 kB</div>
+                                <div>1.09%</div>
                             </small>
                         </div>
                     </section>
