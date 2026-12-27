@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/Spotify-161b22?style=for-the-badge&logo=spotify&logoColor=1db954" alt="Spotify" />
 </a>
 <a href="https://github.com/Tejas0113?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-29-161b22?style=for-the-badge&logo=github&logoColor=e6edf3" alt="GitHub Repositories" />
+  <img src="https://img.shields.io/github/followers/Tejas0113?label=Followers&style=for-the-badge&color=0ea5e9&labelColor=161b22" alt="GitHub Followers" />
 </a>
 
 </div>
@@ -23,10 +23,10 @@
 
 ### About Me
 
-- 👋 **Who I Am — Tejas Namde, a Cybersecurity Student, Full-Stack & Web Developer, and Python Builder from Mumbai, India**
-- 🎓 **Where & What I'm Studying — Pursuing B.Tech in Computer Science & Engineering (2026–2030) at ITM Skills University, Kharghar, focused on Cybersecurity, Web Architecture, Python & Generative AI**
-- 💡 **Interests — Offensive & defensive security, AI-powered scam/threat intelligence, interactive UI/UX design, Python automation, and LeetCode problem-solving**
-- 🛠️ **What I've Built — Real-world products including [S.P.E.A.R.](https://github.com/Tejas0113/S.P.E.A.R.), [TypeSpeed 1.0](https://github.com/Tejas0113/TypeSpeed-1.0), [Gully-Score 1.0](https://github.com/Tejas0113/Gully-Score-1.0), [Shortly](https://github.com/Tejas0113/Shortly), Focus, FileForage, Liquid Flow Cursor, and Civica**
+- 👋 **Who I Am — Tejas Namde, a Cybersecurity Student, Full-Stack Developer, and Python Builder from Mumbai, India**
+- 🎓 **Education — B.Tech in Computer Science & Engineering (2026–2030) at ITM Skills University, Kharghar, focused on Cybersecurity, Web Architecture, Python & Generative AI**
+- 💡 **Interests — Offensive & defensive security, AI-powered scam/threat intelligence, interactive UI/UX engineering, Python automation, and problem-solving**
+- 🛠️ **Flagship Work — [S.P.E.A.R.](https://github.com/Tejas0113/S.P.E.A.R.), [TypeSpeed 1.0](https://github.com/Tejas0113/TypeSpeed-1.0), [Shortly](https://github.com/Tejas0113/Shortly), [Gain-Ai](https://github.com/Tejas0113/Gain-Ai), [Gully-Score 1.0](https://github.com/Tejas0113/Gully-Score-1.0), FileForge, and Civica**
 - ⚡ **Motto — Building. Breaking. Securing. Learning. Always shipping and leveling up**
 
 ---
@@ -34,7 +34,7 @@
 ### Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,html,css,js,notion,figma&perline=6&theme=dark" alt="Tech Stack: Python, HTML, CSS, JavaScript, Notion, Figma" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,tailwind,express,prisma,supabase,html,css,vercel,git,figma&perline=7&theme=dark" alt="Tech Stack: Python, TypeScript, JavaScript, React, Next.js, Tailwind CSS, Express, Prisma, Supabase, HTML, CSS, Vercel, Git, Figma" />
 </div>
 
 ---
@@ -56,26 +56,45 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/Tejas0113/Gully-Score-1.0">Gully-Score 1.0</a></strong> · <a href="https://gully-score-10.vercel.app">Live</a><br />
-      <sub>Live street-cricket scoring app with match analytics &amp; exports.</sub><br />
-      <code>TypeScript</code> · <code>React</code> · <code>Express</code> · <code>Motion</code>
-    </td>
-    <td width="50%" valign="top">
       <strong><a href="https://github.com/Tejas0113/Shortly">Shortly</a></strong> · <a href="https://shortly-ochre-nu.vercel.app">Live</a><br />
       <sub>High-performance URL shortening &amp; brand redirection platform.</sub><br />
       <code>TypeScript</code> · <code>Prisma</code> · <code>Express</code> · <code>Vitest</code>
     </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Tejas0113/Gain-Ai">Gain-Ai</a></strong> · <a href="https://gain-ai.vercel.app/">Live</a><br />
+      <sub>AI-powered nutrition, food scanning &amp; fitness platform.</sub><br />
+      <code>Next.js</code> · <code>Supabase</code> · <code>Gemini API</code>
+    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Focus</strong> &amp; <strong>FileForage</strong><br />
-      <sub>Productivity workflow &amp; smart file discovery/management tools.</sub><br />
-      <code>Full-Stack</code> · <code>Developer Tooling</code>
+      <strong><a href="https://github.com/Tejas0113/Gully-Score-1.0">Gully-Score 1.0</a></strong> · <a href="https://gully-score-10.vercel.app">Live</a><br />
+      <sub>Live street-cricket scoring app with 3D toss &amp; Excel exports.</sub><br />
+      <code>TypeScript</code> · <code>React</code> · <code>Three.js</code> · <code>Motion</code>
     </td>
     <td width="50%" valign="top">
-      <strong>Liquid Flow Cursor</strong> &amp; <strong>Civica</strong><br />
-      <sub>Interactive fluid cursor UX experiments &amp; civic-tech web engineering.</sub><br />
-      <code>Web UI</code> · <code>Motion</code> · <code>Full-Stack</code>
+      <strong><a href="https://github.com/Tejas0113/30_days_Python_Challenge">30 Days of Python</a></strong> &amp; <strong><a href="https://github.com/Tejas0113/DecodeLabs-Internship">DecodeLabs AI</a></strong><br />
+      <sub>Daily Python engineering streak &amp; internship AI chatbot project.</sub><br />
+      <code>Python</code> · <code>Automation</code> · <code>ML</code>
+    </td>
+  </tr>
+</table>
+
+### Curated Collections
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/Tejas0113/Games">🎮 Games</a></strong><br />
+      <sub>Three.js 3D arcade &amp; MediaPipe hand-gesture games.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/Tejas0113/Web-Lab">🧪 Web-Lab</a></strong><br />
+      <sub>WebGL shaders, gesture art, landing pages &amp; micro-tools.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/Tejas0113/CS-Foundations">📚 CS-Foundations</a></strong><br />
+      <sub>Python CLI utilities &amp; vanilla web fundamentals.</sub>
     </td>
   </tr>
 </table>
